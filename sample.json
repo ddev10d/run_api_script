@@ -1,0 +1,69 @@
+{
+  "mobileno": "",
+  "selectedDraws": [
+    {
+      "subscriptionMode":"DAILY|WEEKLY|MONTHLY",
+      "drawtime": "9:00 AM"
+    },
+    {
+      "subscriptionMode":"DAILY|WEEKLY|MONTHLY",
+      "drawtime": "10:00 AM"
+    },
+    {
+      "subscriptionMode":"DAILY|WEEKLY|MONTHLY",
+      "drawtime": "8:25 PM"
+    },
+    {
+      "subscriptionMode":"DAILY|WEEKLY|MONTHLY",
+      "drawtime": "06:30 PM"
+    }
+  ],
+  "appType": "WEB|APP|AGENTAPP",
+  "isAutoRenew":"0|1"
+}
+
+[
+  {
+    "subscriptionMode":"DAILY",
+    "drawtime": "9:00 AM"
+  },
+  {
+    "subscriptionMode":"DAILY",
+    "drawtime": "10:00 AM"
+  },
+  {
+    "subscriptionMode":"DAILY",
+    "drawtime": "8:25 PM"
+  },
+  {
+    "subscriptionMode":"DAILY",
+    "drawtime": "9:00 AM"
+  },
+  {
+    "subscriptionMode":"WEEKLY",
+    "drawtime": "9:00 AM"
+  }
+]
+
+
+
+response
+
+{
+  "mobileno" : "",
+  "oneday" : [
+    {
+      "drawtime":"9:00 AM",
+      "drawname":"INHOUSE"
+    }
+  ],
+  "weekly" : [
+    {
+      "drawtime":"8:25 PM",
+      "drawname":"GHANA"
+    }
+  ],
+  "monthly" : [
+    
+  ]
+}
